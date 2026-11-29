@@ -4,5 +4,5 @@
         "unit_tests": 1
     },
     "invariant_test_paths": [],
-    "install_command": "pip install --upgrade pip && pip install requests 'numpy<2' torch==1.9.0 torchvision==0.10.0 && pip install -e ."
+    "install_command": "echo 'numpy<2\nPillow<10' > /tmp/gluoncv_build_constraints.txt && pip install --upgrade pip && PIP_CONSTRAINT=/tmp/gluoncv_build_constraints.txt pip install requests 'numpy<2' torch==1.9.0 torchvision==0.10.0 && PIP_CONSTRAINT=/tmp/gluoncv_build_constraints.txt pip install -e ."
 }

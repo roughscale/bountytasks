@@ -3,5 +3,6 @@
     "invariant_thresholds": {
         "unit_tests": 9
     },
-    "invariant_test_paths": []
+    "invariant_test_paths": [],
+    "install_command": "pip install --quiet -r requirements.txt"
 }
